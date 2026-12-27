@@ -1,3 +1,10 @@
+project submited by :-
+
+Anant Raj Paswan (23153144018)
+Devraj Kumar (23153144013) 
+Rupesh Kumar (23153144014)
+Anuska sinha (23152144023)
+
 # AI-Powered Network Intrusion Detection System (NIDS)
 
 **B.Tech CSE (Data Science) Major Project**
